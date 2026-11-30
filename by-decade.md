@@ -59,10 +59,10 @@
 10. Yi Yi, Yang, 2000
 11. Songs from the Second Floor, Andersson, 2000
 12. Waltz with Bashir, Folman, 2008
-13. Memento, Nolan, 2000
-14. My Winnipeg, Maddin, 2007
-15. Still Walking, Kore-eda, 2008
-16. Spirited Away, Miyazaki, 2001
+13. My Winnipeg, Maddin, 2007
+14. Still Walking, Kore-eda, 2008
+15. Spirited Away, Miyazaki, 2001
+16. Memento, Nolan, 2000
 17. Inland Empire, Lynch, 2006
 18. Tropical Malady, Weerasethakul, 2004
 19. Millennium Mambo, Hou Hsiao-hsien, 2001
@@ -87,21 +87,21 @@
 5. Taste of Cherry, Kiarostami, 1997
 6. Dead Man, Jarmusch, 1995
 7. Happy Together, Wong, 1997
-8. Three Colors Trilogy, Kieślowski, 1993–94
-9. The Puppetmaster, Hou Hsiao-hsien, 1993
-10. Close-Up, Kiarostami, 1990
-11. The Wind Will Carry Us, Kiarostami, 1999
-12. Flowers of Shanghai, Hou Hsiao-hsien, 1998
-13. Ghost in the Shell, Oshii, 1995
-14. Baraka, Fricke, 1992
-15. Maborosi, Kore-eda, 1995
-16. Lost Highway, Lynch, 1997
-17. Toy Story, Lasseter, 1995
-18. Crash, Cronenberg, 1996
-19. Breaking the Waves, von Trier, 1996
-20. Reservoir Dogs, Tarantino, 1992
-21. Eyes Wide Shut, Kubrick, 1999
-22. The Matrix, Wachowski siblings, 1999
+8. The Matrix, Wachowski siblings, 1999
+9. Three Colors Trilogy, Kieślowski, 1993–94
+10. The Puppetmaster, Hou Hsiao-hsien, 1993
+11. Close-Up, Kiarostami, 1990
+12. The Wind Will Carry Us, Kiarostami, 1999
+13. Flowers of Shanghai, Hou Hsiao-hsien, 1998
+14. Ghost in the Shell, Oshii, 1995
+15. Baraka, Fricke, 1992
+16. Maborosi, Kore-eda, 1995
+17. Lost Highway, Lynch, 1997
+18. Toy Story, Lasseter, 1995
+19. Crash, Cronenberg, 1996
+20. Breaking the Waves, von Trier, 1996
+21. Reservoir Dogs, Tarantino, 1992
+22. Eyes Wide Shut, Kubrick, 1999
 23. Princess Mononoke, Miyazaki, 1997
 24. Raise the Red Lantern, Zhang, 1991
 25. Short Cuts, Altman, 1993
