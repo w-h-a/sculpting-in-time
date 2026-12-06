@@ -13,11 +13,11 @@
 8. **Sátántangó** (Tarr, 1994)
 9. **The Modernity Trilogy (L'Avventura, La Notte, L'Eclisse)** (Antonioni, 1960–62)
 10. **The 1960s Trilogy (Days of Being Wild, In the Mood for Love, 2046)** (Wong Kar-Wai, 1990–2004)
-11. **Chungking Express / Fallen Angels** (Wong Kar-Wai, 1994–95)
-12. **Solaris** (Tarkovsky, 1972)
 
 ## Tier 2
 
+11. **Chungking Express / Fallen Angels** (Wong Kar-Wai, 1994–95)
+12. **Solaris** (Tarkovsky, 1972)
 13. **Jeanne Dielman** (Akerman, 1975)
 14. **Mulholland Dr.** (Lynch, 2001)
 15. **A Man Escaped** (Bresson, 1956)
@@ -99,7 +99,7 @@
 87. **Vivre sa vie** (Godard, 1962)
 88. **Songs from the Second Floor** (Andersson, 2000)
 89. **Metropolis** (Lang, 1927)
-90. **Stranger Than Paradise** (Jarmusch, 1984)
+90. **Down by Law** (Jarmusch, 1986)
 91. **The 400 Blows** (Truffaut, 1959)
 92. **Tabu** (Gomes, 2012)
 93. **Upstream Color** (Carruth, 2013)

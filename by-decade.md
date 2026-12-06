@@ -117,7 +117,7 @@
 2. The Sacrifice, Tarkovsky, 1986
 3. Damnation, Tarr, 1988
 4. Wings of Desire, Wenders, 1987
-5. Stranger Than Paradise, Jarmusch, 1984
+5. Down by Law, Jarmusch, 1986
 6. Do the Right Thing, Lee, 1989
 7. Blue Velvet, Lynch, 1986
 8. My Neighbor Totoro, Miyazaki, 1988
@@ -135,7 +135,7 @@
 20. Koyaanisqatsi, Reggio, 1983
 21. Alice, Švankmajer, 1988
 22. Gates of Heaven, Morris, 1980
-23. Down by Law, Jarmusch, 1986
+23. Stranger Than Paradise, Jarmusch, 1984
 24. The Elephant Man, Lynch, 1980
 25. Full Metal Jacket, Kubrick, 1987
 26. Blood Simple, Coen, 1984
