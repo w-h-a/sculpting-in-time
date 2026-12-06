@@ -57,8 +57,8 @@
 49. **3 Women** (Altman, 1977)
 50. **Dead Man** (Jarmusch, 1995)
 51. **The Tree of Life** (Malick, 2011)
-52. **Bicycle Thieves** (De Sica, 1948)
-53. **A Hidden Life** (Malick, 2019)
+52. **A Hidden Life** (Malick, 2019)
+53. **Bicycle Thieves** (De Sica, 1948)
 54. **The Sacrifice** (Tarkovsky, 1986)
 55. **Damnation** (Tarr, 1988)
 56. **Once Upon a Time in Anatolia** (Ceylan, 2011)
@@ -109,13 +109,13 @@
 97. **The Red Shoes** (Powell & Pressburger, 1948)
 98. **The Matrix** (Wachowski siblings, 1999)
 99. **Battleship Potemkin** (Eisenstein, 1925)
-100. **Contempt** (Godard, 1963)
-101. **My Winnipeg** (Maddin, 2007)
-102. **Band of Outsiders** (Godard, 1964)
+100. **My Winnipeg** (Maddin, 2007)
 
 ## Tier 4
 *Other well-crafted films.*
 
+101. **Contempt** (Godard, 1963)
+102. **Band of Outsiders** (Godard, 1964)
 103. **Yojimbo** (Kurosawa, 1961)
 104. **La Dolce Vita** (Fellini, 1960)
 105. **Do the Right Thing** (Lee, 1989)
