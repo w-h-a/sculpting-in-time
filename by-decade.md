@@ -144,7 +144,6 @@
 29. Hannah and Her Sisters, Allen, 1986
 30. Cinema Paradiso, Tornatore, 1988
 
-
 ## 1970s
 
 1. Mirror, Tarkovsky, 1975
@@ -168,25 +167,25 @@
 19. 7 Plus Seven, Apted, 1970
 20. McCabe & Mrs. Miller, Altman, 1971
 21. Heart of Glass, Herzog, 1976
-22. Cries and Whispers, Bergman, 1972
+22. Scenes from a Marriage, Bergman, 1974
 23. Tale of Tales, Norstein, 1979
 24. The Black Stallion, Ballard, 1979
 25. F for Fake, Welles, 1973
-26. That Obscure Object of Desire, Buñuel, 1977
-27. MASH, Altman, 1970
-28. Don't Look Now, Roeg, 1973
-29. Suspiria, Argento, 1977
-30. The Phantom of Liberty, Buñuel, 1974
-31. WR: Mysteries of the Organism, Makavejev, 1971
-32. The Man Who Fell to Earth, Roeg, 1976
-33. The Long Goodbye, Altman, 1973
-34. Discreet Charm of the Bourgeoisie, Buñuel, 1972
-35. The Godfather Part II, Coppola, 1974
-36. The Godfather, Coppola, 1972
-37. Chinatown, Polanski, 1974
-38. Annie Hall, Allen, 1977
-39. Dog Day Afternoon, Lumet, 1975
-40. Manhattan, Allen, 1979
+26. MASH, Altman, 1970
+27. Don't Look Now, Roeg, 1973
+28. Suspiria, Argento, 1977
+29. The Phantom of Liberty, Buñuel, 1974
+30. WR: Mysteries of the Organism, Makavejev, 1971
+31. The Man Who Fell to Earth, Roeg, 1976
+32. The Long Goodbye, Altman, 1973
+33. Discreet Charm of the Bourgeoisie, Buñuel, 1972
+34. The Godfather Part II, Coppola, 1974
+35. The Godfather, Coppola, 1972
+36. Chinatown, Polanski, 1974
+37. Annie Hall, Allen, 1977
+38. Dog Day Afternoon, Lumet, 1975
+39. Manhattan, Allen, 1979
+40. Day for Night, Truffaut, 1973
 
 ## 1960s
 
