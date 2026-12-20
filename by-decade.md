@@ -175,17 +175,17 @@
 27. Don't Look Now, Roeg, 1973
 28. Suspiria, Argento, 1977
 29. The Phantom of Liberty, Buñuel, 1974
-30. The Man Who Fell to Earth, Roeg, 1976
-31. The Long Goodbye, Altman, 1973
-32. Discreet Charm of the Bourgeoisie, Buñuel, 1972
-33. The Godfather Part II, Coppola, 1974
-34. The Godfather, Coppola, 1972
-35. Chinatown, Polanski, 1974
-36. Annie Hall, Allen, 1977
-37. Dog Day Afternoon, Lumet, 1975
-38. Manhattan, Allen, 1979
-39. Day for Night, Truffaut, 1973
-40. Enter the Dragon, Clouse, 1973
+30. Enter the Dragon, Clouse, 1973
+31. The Man Who Fell to Earth, Roeg, 1976
+32. The Long Goodbye, Altman, 1973
+33. Discreet Charm of the Bourgeoisie, Buñuel, 1972
+34. The Godfather Part II, Coppola, 1974
+35. The Godfather, Coppola, 1972
+36. Chinatown, Polanski, 1974
+37. Annie Hall, Allen, 1977
+38. Dog Day Afternoon, Lumet, 1975
+39. Manhattan, Allen, 1979
+40. Day for Night, Truffaut, 1973
 
 ## 1960s
 
