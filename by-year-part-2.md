@@ -348,32 +348,27 @@
 10. The Phoenician Scheme (Wes Anderson)
 
 ### 2026
-*(in progress)*
 
 **Wes:**
-1. Possible Love (Lee Chang-dong) A
-2. Teenage Sex and Death at Camp Miasma (Schoenbrun) A-
-3. Paper Tiger (Gray) A-
-4. La Bola Negra (Calvo & Ambrossi) A-
-5. Wild Horse Nine (McDonagh) A-
-6. Gentle Monster (Kreutzer) B+
-7. Backrooms (Parsons) B+
-8. The Drama (Borgli) B+
-9. Toy Story 5 (Stanton) B+
-10. Obsession (Barker) B
-11. Project Hail Mary (Lord & Miller) B
-12. 28 Years Later: The Bone Temple (DaCosta) B
+1. Possible Love (Lee Chang-dong)
+2. Werwulf (Eggers)
+3. Teenage Sex and Death at Camp Miasma (Schoenbrun)
+4. Paper Tiger (Gray)
+5. La Bola Negra (Calvo & Ambrossi)
+6. Wild Horse Nine (McDonagh)
+7. Gentle Monster (Kreutzer)
+8. The Drama (Borgli)
+9. Backrooms (Parsons)
+10. Dune: Part Three (Villeneuve)
 
 **Val:**
-1. Wild Horse Nine (McDonagh) A
-2. Possible Love (Lee Chang-dong) A
-3. Paper Tiger (Gray) A
-4. La Bola Negra (Calvo & Ambrossi) A-
-5. Teenage Sex and Death at Camp Miasma (Schoenbrun) A-
-6. Backrooms (Kane Parsons) A-
-7. The Drama (Kristoffer Borgli) B+
-8. Gentle Monster (Kreutzer) B+
-9. Toy Story 5 (Andrew Stanton) B+
-10. Obsession (Barker) B+
-11. Project Hail Mary (Lord & Miller) B
-12. 28 Years Later: The Bone Temple (Nia DaCosta) B
+1. Wild Horse Nine (McDonagh)
+2. Possible Love (Lee Chang-dong)
+3. Paper Tiger (Gray)
+4. Werwulf (Eggers)
+5. La Bola Negra (Calvo & Ambrossi) 
+6. Teenage Sex and Death at Camp Miasma (Schoenbrun) 
+7. Backrooms (Kane Parsons) 
+8. The Drama (Kristoffer Borgli)
+9. Gentle Monster (Kreutzer) 
+10. Dune: Part Three (Villeneuve)
