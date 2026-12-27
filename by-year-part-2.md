@@ -357,9 +357,9 @@
 5. La Bola Negra (Calvo & Ambrossi)
 6. Wild Horse Nine (McDonagh)
 7. Gentle Monster (Kreutzer)
-8. The Drama (Borgli)
-9. Backrooms (Parsons)
-10. Dune: Part Three (Villeneuve)
+8. Backrooms (Parsons)
+9. The Drama (Borgli)
+10. Toy Story 5 (Stanton)
 
 **Val:**
 1. Wild Horse Nine (McDonagh)
