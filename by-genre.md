@@ -155,3 +155,12 @@
 19. **Sunset Blvd.** (Wilder, 1950) 
 20. **Double Indemnity** (Wilder, 1944)
 21. **The Big Sleep** (Hawks, 1946) 
+
+## Westerns
+
+1. **Once Upon a Time in the West** (Leone, 1968) 
+2. **Dead Man** (Jarmusch, 1995)
+3. **The Man with No Name Trilogy (Fistful, For a Few Dollars More, The Good the Bad and the Ugly)** (Leone, 1964–66) 
+4. **The Searchers** (Ford, 1956) 
+5. **My Darling Clementine** (Ford, 1946) 
+6. **The Man Who Shot Liberty Valance** (Ford, 1962) 
